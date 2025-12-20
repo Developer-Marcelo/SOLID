@@ -1,33 +1,33 @@
 # SOLID Principles – TypeScript Examples
 
-Este repositório contém exemplos práticos dos princípios **SOLID**, implementados em **TypeScript**, com foco em clareza, boas práticas e arquitetura limpa.
+This repository contains practical examples of the **SOLID** principles, implemented in **TypeScript**, with a focus on clarity, best practices, and clean architecture.
 
-Os exemplos foram criados com o objetivo de demonstrar **conceitos**, não frameworks.
+The examples are created to **demonstrate concepts**, not frameworks.
 
 ## 🟢 Single Responsibility Principle (SRP)
 
-> Uma classe deve ter apenas um motivo para mudar.
+> A class should have only one reason to change.
 
-**Exemplo:**  
-Separação entre `UserService` (regras de negócio) e `UserRepository` (acesso a dados).
+**Example:**  
+Separation between `UserService` (business rules) and `UserRepository` (data access).
 
-- O serviço valida regras
-- O repositório apenas gerencia persistência
-- Reduz acoplamento e facilita testes
+- The service validates business rules
+- The repository only handles persistence
+- Reduces coupling and makes testing easier
 
-📁 `src/single-responsability/`
+📁 `src/single-responsibility/`
 
 ---
 
 ## 🔵 Open/Closed Principle (OCP)
 
-> Entidades devem estar abertas para extensão, mas fechadas para modificação.
+> Entities should be open for extension but closed for modification.
 
-**Exemplo:**  
-Processamento de pagamento usando uma interface `PaymentMethod`.
+**Example:**  
+Payment processing using a `PaymentMethod` interface.
 
-- Novos métodos de pagamento podem ser adicionados
-- Nenhuma modificação é necessária no processador
+- New payment methods can be added
+- No modification is needed in the processor
 
 📁 `src/open-closed/`
 
@@ -35,26 +35,28 @@ Processamento de pagamento usando uma interface `PaymentMethod`.
 
 ## 🟣 Liskov Substitution Principle (LSP)
 
-> Objetos de uma classe base devem poder ser substituídos por suas subclasses sem quebrar o sistema.
+> Objects of a base class should be replaceable by objects of its subclasses without breaking the system.
 
-**Exemplo:**  
-Interface `Bird` com o método `move()`.
+**Example:**  
+`Bird` interface with the method `move()`.
 
-- `FlyingBird` e `Penguin` respeitam o contrato
-- Nenhuma implementação quebra o código cliente
+- `FlyingBird` and `Penguin` respect the contract
+- No implementation breaks the client code
 
 📁 `src/liskov-substitution/`
 
+---
+
 ## 🟠 Interface Segregation Principle (ISP)
 
-> Nenhuma classe deve ser forçada a depender de métodos que não utiliza.
+> No class should be forced to depend on methods it does not use.
 
-**Exemplo:**  
-Interfaces `Workable` e `Eatable`.
+**Example:**  
+Interfaces `Workable` and `Eatable`.
 
-- Humanos trabalham e comem
-- Robôs apenas trabalham
-- Interfaces pequenas e focadas
+- Humans work and eat
+- Robots only work
+- Small, focused interfaces
 
 📁 `src/interface-segregation/`
 
@@ -62,26 +64,26 @@ Interfaces `Workable` e `Eatable`.
 
 ## 🔴 Dependency Inversion Principle (DIP)
 
-> Módulos de alto nível não devem depender de módulos de baixo nível, ambos devem depender de abstrações.
+> High-level modules should not depend on low-level modules; both should depend on abstractions.
 
-**Exemplo:**  
-`NotificationService` depende da interface `MessageSender`.
+**Example:**  
+`NotificationService` depends on the `MessageSender` interface.
 
-- Implementações como Email, SMS e WhatsApp são intercambiáveis
-- O serviço não conhece detalhes de infraestrutura
+- Implementations like Email, SMS, and WhatsApp are interchangeable
+- The service does not know infrastructure details
 
 📁 `src/dependency-inversion/`
 
 ---
 
-## 🚀 Tecnologias
+## 🚀 Technologies
 
 - TypeScript
-- Programação Orientada a Objetos
-- Princípios SOLID
+- Object-Oriented Programming
+- SOLID Principles
 
 ---
 
-## 📌 Objetivo
+## 📌 Purpose
 
-Demonstrar domínio sobre os conceitos SOLID, aplicabilidade para um código mais limpo e coeso.
+To demonstrate mastery of SOLID concepts and their applicability for cleaner, more cohesive code.
