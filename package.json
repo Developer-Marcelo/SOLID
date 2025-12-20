@@ -2,11 +2,19 @@
   "name": "solid",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "main.ts",
   "scripts": {
     "build": "tsc",
     "start": "node dist/main.js",
-    "dev": "ts-node main.ts"
+    "dev": "ts-node src/main.ts",
+    "single-responsability-dev": "ts-node src/single-responsability/test-single-responsability.ts",
+    "single-responsability": "ts-node dist/single-responsability/test-single-responsability.js",
+    "dependency-inversion-dev": "ts-node src/dependency-inversion/test-dependency-inversion.ts",
+    "dependency-inversion": "ts-node dist/dependency-inversion/test-dependency-inversion.js",
+    "interface-segregation-dev": "ts-node src/interface-segregation/test-interface-segregation.ts",
+    "interface-segregation": "ts-node dist/interface-segregation/test-interface-segregation.js",
+    "liskov-substitution-dev": "ts-node src/liskov-substitution/test-liskov-substitution.ts",
+    "liskov-substitution": "ts-node dist/liskov-substitution/test-liskov-substitution.js"
   },
   "keywords": [],
   "author": "",
