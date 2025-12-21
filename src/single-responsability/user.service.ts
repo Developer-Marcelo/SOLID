@@ -1,5 +1,5 @@
-import { UserRepository } from "./user.repository";
-import { User } from "./user.interface";
+import { UserRepository } from "@/single-responsability/user.repository";
+import { User } from "@/single-responsability/user.interface";
 
 export class UserService {
   constructor(private userRepository: UserRepository) {}

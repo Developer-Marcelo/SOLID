@@ -1,7 +1,7 @@
-import { EmailSender } from "./email-sender";
-import { NotificationService } from "./notification.service";
-import { SmsSender } from "./sms-sender";
-import { WhatsappSender } from "./whatsapp-sender";
+import { EmailSender } from "@/dependency-inversion/email-sender";
+import { NotificationService } from "@/dependency-inversion/notification.service";
+import { SmsSender } from "@/dependency-inversion/sms-sender";
+import { WhatsappSender } from "@/dependency-inversion/whatsapp-sender";
 
 const emailSender = new EmailSender();
 const smsSender = new SmsSender();

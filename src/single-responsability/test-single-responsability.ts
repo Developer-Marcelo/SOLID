@@ -1,5 +1,5 @@
-import { UserRepository } from "./user.repository";
-import { UserService } from "./user.service";
+import { UserRepository } from "@/single-responsability/user.repository";
+import { UserService } from "@/single-responsability/user.service";
 
 const userRepository = new UserRepository();
 const userService = new UserService(userRepository);

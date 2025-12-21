@@ -1,4 +1,4 @@
-import { PaymentMethod } from "./payment-method.interface";
+import { PaymentMethod } from "@/open-closed/payment-method.interface";
 
 export class PaymentProcessor {
   constructor(private paymentMethod: PaymentMethod) {}

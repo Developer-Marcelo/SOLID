@@ -1,6 +1,6 @@
-import { FlyingBird } from "./flying-bird";
-import { MovingProcessor } from "./moving-processor";
-import { Penguin } from "./penguin";
+import { FlyingBird } from "@/liskov-substitution/flying-bird";
+import { MovingProcessor } from "@/liskov-substitution/moving-processor";
+import { Penguin } from "@/liskov-substitution/penguin";
 
 //example 1
 const penguin = new Penguin();

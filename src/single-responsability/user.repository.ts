@@ -1,4 +1,4 @@
-import type { User } from "./user.interface";
+import type { User } from "@/single-responsability/user.interface";
 
 export class UserRepository {
   private users: User[] = [];
