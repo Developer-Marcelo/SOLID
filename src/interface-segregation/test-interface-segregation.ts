@@ -1,7 +1,7 @@
-import { Human } from "./human";
-import { Robot } from "./robot";
-import { Workable } from "./workable.interface";
-import { Eatable } from "./eatable.interface";
+import { Human } from "@/interface-segregation/human";
+import { Robot } from "@/interface-segregation/robot";
+import { Workable } from "@/interface-segregation/workable.interface";
+import { Eatable } from "@/interface-segregation/eatable.interface";
 
 function startWork(worker: Workable): void {
   worker.work();

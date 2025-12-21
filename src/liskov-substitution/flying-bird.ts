@@ -1,4 +1,4 @@
-import { Bird } from "./bird.interface";
+import { Bird } from "@/liskov-substitution/bird.interface";
 
 export class FlyingBird implements Bird {
   move() {

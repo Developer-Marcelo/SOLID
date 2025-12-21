@@ -1,4 +1,4 @@
-import { Workable } from "./workable.interface";
+import { Workable } from "@/interface-segregation/workable.interface";
 
 export class Robot implements Workable {
   work(): void {

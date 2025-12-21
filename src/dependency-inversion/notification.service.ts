@@ -1,4 +1,4 @@
-import { MessageSender } from "./message-sender.interface";
+import { MessageSender } from "@/dependency-inversion/message-sender.interface";
 
 export class NotificationService {
   constructor(private messageSender: MessageSender) {}

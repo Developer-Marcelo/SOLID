@@ -1,7 +1,7 @@
-import { CreditCard } from "./credit-payment.method";
-import { DebitCard } from "./debit-payment.method";
-import { PaymentProcessor } from "./payment-processor";
-import { Pix } from "./pix-payment.method";
+import { CreditCard } from "@/open-closed/credit-payment.method";
+import { DebitCard } from "@/open-closed/debit-payment.method";
+import { PaymentProcessor } from "@/open-closed/payment-processor";
+import { Pix } from "@/open-closed/pix-payment.method";
 
 //example 1
 const pix = new Pix();
